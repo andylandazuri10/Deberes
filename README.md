@@ -1,42 +1,28 @@
 
-# Tarea 6.0 - Bloques de Código en PostgreSQL y PL/pgSQL
+# Deberes - Repositorio Académico
 
-## Información general
+Repositorio personal para organizar y almacenar los trabajos,
+ejercicios y proyectos desarrollados durante mi formación
+académica en Desarrollo de Software.
 
-Repositorio académico correspondiente a la asignatura de Base de Datos Avanzadas.
+## Asignaturas
 
-**Objetivo:** Desarrollar ejercicios prácticos utilizando bloques de código en PL/pgSQL, aplicando estructuras condicionales y repetitivas.
+| Asignatura | Contenido |
+|---|---|
+| Base de Datos Avanzadas | Ejercicios de PostgreSQL y PL/pgSQL |
+| Métodos de Desarrollo | Proyectos y documentación de software |
+| Programación | Ejercicios y prácticas de programación |
+| Otras asignaturas | Próximos trabajos académicos |
 
-## Tecnologías utilizadas
+## Tecnologías y herramientas
 
+- Git y GitHub
 - PostgreSQL
 - PL/pgSQL
-- Git
-- GitHub
+- TypeScript
+- Python
 
-## Contenido
+## Objetivo
 
-| Bloque | Descripción | Ejercicios |
-|---|---|---:|
-| IF | Estructuras condicionales | 5 |
-| FOR | Ciclos de repetición FOR | 5 |
-| WHILE | Ciclos de repetición WHILE | 5 |
-| CASE | Estructuras de selección | 5 |
-
-## Estructura del proyecto
-
-```text
-Tarea-6/
-├── IF/
-├── FOR/
-├── WHILE/
-└── CASE/
-```
-
-## Autor
-
-Andy Landazuri.
-
-## Año académico
-
-2026
+Mantener un registro organizado de las actividades académicas,
+prácticas y proyectos desarrollados durante mi formación.
